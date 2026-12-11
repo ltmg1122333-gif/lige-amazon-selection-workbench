@@ -1,5 +1,7 @@
 # 跨境长安李哥 · 亚马逊选品工作台 · 粉丝模板
 
+## Cross-Border Lige · Amazon Product Selection Workbench — Fan Template
+
 选品判断、市场体检、利润核算工作台。
 
 打开 `index.html` 即可使用，无需安装。
